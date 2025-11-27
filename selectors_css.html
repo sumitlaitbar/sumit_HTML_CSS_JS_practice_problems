@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selectors in css</title>
+    <style>
+        /* Element selectors */
+        body{
+            background:rgb(107, 163, 61);
+        }
+div{
+    background:violet;
+/* 
+    class selectors */
+}
+.red{
+    background: pink;
+}
+/* id selectors */
+#yellow{
+    background: red;
+}
+/* child selector */
+div > p{
+    background:blue;
+    color:violet;
+}
+
+/* decendant selectors */
+
+    div p {
+        background:dodgerblue;
+        color: red;
+    }
+
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+**************************************************
+
+/* pseudo selector */
+****************************************************
+/* visited link color is red hogo */
+
+a:visited {
+    color: red;
+}
+
+/* no visited link color blue */
+
+a:link {
+    color: blue;
+}
+/* websites ko touch karte hai tab bg colo red hoga */
+a:active {
+    background:red;
+}
+
+/* when curser is on link bg color is change */
+a:hover {
+    background: yellow;
+}
+/* 
+.box:first-child {
+    background: rebeccapurple; */
+/* } */
+/* .box::first-line {
+    color: rgb(5, 98, 61); */
+/* } */
+
+/* .box::first-line {
+    color: red; */
+   
+/* } */
+/* 
+.boxes *{
+    color: aqua;
+    border: 2px solid black;
+} 
+.box {
+    border: 2px solid black; */
+/* } */
+/* .boxes::before {
+    content:"Sumit";
+
+ 
+}
+.boxes::after {
+ content: "Amit";
+}
+::selection {
+ color: aqua;background: #000;
+}
+.box::first-letter {
+    color: red;
+    background: black;
+    font-size: 45px;
+}
+
+
+ikn */
+
+input::placeholder {
+     color: rgb(43, 226, 162);
+
+}
+
+    </style>
+
+    
+</head>
+
+
+<body>
+
+<div class="red">
+    Hi I am sumit
+</div>
+
+<div id="yellow">
+    Hi I am Aditya
+</div>
+
+<div>
+  <article>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam laborum porro labore, eveniet quis dolores qui deleniti itaque neque nisi doloribus dolore excepturi!</p>
+  </article>
+</div>
+<a href="https://www.google.com">Go to google</a>
+<a href="https://www.facebook.com">Go to facebook</a>
+
+
+<h1>more on css selectors</h1>
+<div class="boxes">
+    <div class="box">Hey i am a box
+auta dignissimos consectetur, officia nihil animi possimus.
+    </div>
+    <input type="text"placeholder="enter your name="" ">
+</div>
+
+</body>
+</html>

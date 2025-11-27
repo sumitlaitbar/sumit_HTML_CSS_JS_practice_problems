@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media Query,css
+    </title>
+    <style>
+body {
+    background: red;
+}
+@media screen and (orientation: landscape){
+body {
+    border: purple;
+}
+    
+}
+@media  only screen and (max-width:455px ) 
+{
+     body {
+        background: blueviolet;
+    
+
+.boxes {
+    flex-direction: column;
+}
+     }
+
+}
+
+.boxes {
+    display: flex;
+}
+.box {
+    display: flex;
+    border: 2px solid rgb(0, 0, 0);
+    margin: 5px;
+    background: rgb(49, 226, 43);
+    padding: 5px;
+    width: 200px;
+    height:250px
+    
+
+    
+    
+
+
+
+}
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"> </div>
+        <div class="box"></div>
+    </div>
+</body>
+</html>

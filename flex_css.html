@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex in css</title>
+
+    <style>
+        .container {
+            border: 5px solid red;
+            display: flex;
+            height: 80vh;
+            /* justify-content:center; */
+            /* align-items:center; */
+            /* flex-direction: column; */
+            /* flex-wrap:wrap; */
+            /* align-content: center; */
+            /* there is no justify items in flex box  */
+            /* align-content: flex-start; */
+            /* align-content: baseline;
+            flex-flow: row wrap; */
+            /* gap:20px;
+            row-gap: 20px;
+            column-gap: 20px; */
+            /* gap: 20px 10px; */
+        
+          
+        }
+        .item { 
+
+            /* margin: 5px; */
+            padding: 4px;
+            border: 2px solid rgb(0, 0, 0);
+            background: blueviolet;
+            height: 10px;
+            width:60px
+            
+        }
+
+       
+        .item1{
+            flex-grow:5;
+            flex-shrink: 2
+        } 
+
+    </style>
+</head>
+<body>
+    <div class="container">
+       
+        
+        
+       
+       
+       
+        
+   
+        <div class="item"></div>
+        <div class="item1"></div>
+        <div class="item" order-0></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+       
+    </div>
+</body>
+</html>
